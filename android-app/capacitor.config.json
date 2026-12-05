@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.washroomfinder",
+  "appName": "Washroom Finder",
+  "webDir": "www",
+  "backgroundColor": "#AAD3DF",
+  "android": {
+    "allowMixedContent": false
+  }
+}
